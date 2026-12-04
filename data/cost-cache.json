@@ -3,8 +3,8 @@
   "status": "partial",
   "seasonId": 10,
   "seasonStartBlock": 67614320,
-  "latestKnownBlock": 90100597,
-  "updatedAt": "2026-12-04T08:31:01.483Z",
+  "latestKnownBlock": 90120078,
+  "updatedAt": "2026-12-04T17:51:36.569Z",
   "top100AddressCount": 51,
   "completeChefCount": 0,
   "chefs": {
@@ -41,22 +41,22 @@
     "0xc2948e9257e65533991ed0b0d9c987840614101f": {
       "address": "0xc2948e9257e65533991ed0b0d9c987840614101f",
       "fromBlock": 67657172,
-      "toBlock": 78720493,
+      "toBlock": 78750493,
       "complete": false,
       "cookTxCount": 0,
       "cookiesRaw": "0",
       "gasCostWei": "0",
-      "updatedAt": "2026-12-01T12:05:07.456Z"
+      "updatedAt": "2026-12-04T17:51:36.543Z"
     },
     "0x9296358f9b9b5e938101dea6600bf7fc08607a3e": {
       "address": "0x9296358f9b9b5e938101dea6600bf7fc08607a3e",
       "fromBlock": 67657172,
-      "toBlock": 78720493,
+      "toBlock": 78750493,
       "complete": false,
       "cookTxCount": 0,
       "cookiesRaw": "0",
       "gasCostWei": "0",
-      "updatedAt": "2026-12-01T12:05:07.456Z"
+      "updatedAt": "2026-12-04T17:51:36.543Z"
     },
     "0xf9005df8f9b0a1f6931922871c7172e01ac88f23": {
       "address": "0xf9005df8f9b0a1f6931922871c7172e01ac88f23",
@@ -780,8 +780,8 @@
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-04T08:30:52.135Z",
-    "completedAt": "2026-12-04T08:31:01.483Z",
+    "startedAt": "2026-12-04T17:51:25.878Z",
+    "completedAt": "2026-12-04T17:51:36.569Z",
     "blocksScanned": 30000,
     "txsProcessed": 0,
     "stoppedByBudget": true,
