@@ -2,7 +2,7 @@
   "version": 1,
   "seasonId": 10,
   "status": "complete",
-  "updatedAt": "2026-12-13T09:57:26.033Z",
+  "updatedAt": "2026-12-14T01:45:49.942Z",
   "complete": true,
   "latestSeenKey": "boost|1780696867|0xdb65734df1db12ee8027d774c3228753d568fd9a|1562|1562|1|Activated Secret Recipe|Secret Recipe",
   "latestSeenTimestamp": "1780696867",
@@ -10,13 +10,13 @@
     "timestamp": "1780696853",
     "requestId": "159186"
   },
-  "scannedEvents": 842740,
-  "importedEvents": 6684,
+  "scannedEvents": 843294,
+  "importedEvents": 6688,
   "bakeries": {
     "1551": {
-      "attempts": 3196,
+      "attempts": 3198,
       "successful": 126,
-      "failed": 3070
+      "failed": 3072
     },
     "1554": {
       "attempts": 18,
@@ -69,8 +69,8 @@
       "failed": 0
     },
     "1571": {
-      "attempts": 1618,
-      "successful": 1552,
+      "attempts": 1619,
+      "successful": 1553,
       "failed": 66
     },
     "1578": {
@@ -79,8 +79,8 @@
       "failed": 0
     },
     "1579": {
-      "attempts": 1499,
-      "successful": 1480,
+      "attempts": 1500,
+      "successful": 1481,
       "failed": 19
     },
     "1581": {
