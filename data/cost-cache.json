@@ -3,8 +3,8 @@
   "status": "partial",
   "seasonId": 10,
   "seasonStartBlock": 67614320,
-  "latestKnownBlock": 90357822,
-  "updatedAt": "2026-12-21T01:30:36.511Z",
+  "latestKnownBlock": 90358877,
+  "updatedAt": "2026-12-21T08:42:55.948Z",
   "top100AddressCount": 51,
   "completeChefCount": 0,
   "chefs": {
@@ -71,12 +71,12 @@
     "0x138f024bb776f9bdda1122544044a78099cb0b76": {
       "address": "0x138f024bb776f9bdda1122544044a78099cb0b76",
       "fromBlock": 67687710,
-      "toBlock": 79064387,
+      "toBlock": 79094387,
       "complete": false,
       "cookTxCount": 0,
       "cookiesRaw": "0",
       "gasCostWei": "0",
-      "updatedAt": "2026-12-20T14:18:37.348Z"
+      "updatedAt": "2026-12-21T08:42:55.922Z"
     },
     "0x554a0c6ee8bdd341ae8f397d95bbcdc64b61e5e8": {
       "address": "0x554a0c6ee8bdd341ae8f397d95bbcdc64b61e5e8",
@@ -780,8 +780,8 @@
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-21T01:30:22.254Z",
-    "completedAt": "2026-12-21T01:30:36.511Z",
+    "startedAt": "2026-12-21T08:42:43.468Z",
+    "completedAt": "2026-12-21T08:42:55.948Z",
     "blocksScanned": 30000,
     "txsProcessed": 0,
     "stoppedByBudget": true,
